@@ -64,7 +64,7 @@ WebDINO Japan エンジニア [渡邉浩平](https://scrapbox.io/intro-to-web-de
 
 <div class="fig">
 <svg viewBox="-10 -10 1120 340" role="img" aria-label="入力から判断、判断から出力へ進み、判断と Web (データ)・AI (推論) が双方向にやりとりする関係図。入力・判断・出力を、3D プリンターで作ったケースなどが囲む">
-<rect x="-8" y="0" width="846" height="320" rx="20" class="bx"/><text x="20" y="298" class="l">3D プリンター (製造)<tspan dx="16" font-size="21" font-weight="500">試作・治具・ケース</tspan></text>
+<rect x="-8" y="0" width="846" height="320" rx="20" class="bx"/><text x="20" y="298" class="l">試作<tspan dx="16" font-size="21" font-weight="500">3D プリンターなど</tspan></text>
 <path class="wire" d="M190 110H320M510 110H640M405 180V240H870M870 220H425V180"/>
 <path class="flow" d="M190 110H320M510 110H640M405 180V240H870M870 220H425V180"/>
 <g class="hex"><path d="M100 20l87 50v80l-87 50l-87-50v-80z" class="hx sky"/><text x="100" y="105">入力</text><text x="100" y="140" class="s">センサー</text></g>
@@ -74,7 +74,7 @@ WebDINO Japan エンジニア [渡邉浩平](https://scrapbox.io/intro-to-web-de
 </svg>
 </div>
 
-ハッカソンの作品は、この組み合わせでできています
+自由に組み合わせてみよう！
 
 ---
 
@@ -165,7 +165,7 @@ https://chirimen.org/PiZeroWebSerialConsole/PiZeroWebSerialConsole.html
 2. [SET WiFi] を選択
 3. [wifi Info] を選択して接続を確認
 
-- 青字で "Raspberry Pi's IP Address: \*\*\*" が出たら OK ✅
+- 青字で <span style="color: blue">"Raspberry Pi's IP Address: \*\*\*"</span> が出たら OK ✅
 - "Fail to connect chirimen.org." が出たら 1. からやり直す ❌
 
 Pi Zero W の Wi-Fi は **2.4 GHz だけ**。5 GHz の SSID にはつながりません
@@ -601,7 +601,7 @@ while (true) {
 }
 ```
 
-この中継サーバーはだれでも使えるので、**個人情報は流さない**
+この中継サーバーは誰でも使えるので、**秘密の情報は流さない**
 
 ---
 
