@@ -706,15 +706,15 @@ while (true) {
 <div class="chat">
 <p class="me">温度センサーで LED を光らせて</p>
 <p class="ai">部品もピンも分からないので、想像で書きますね</p>
-<p class="me good">Raspberry Pi Zero の CHIRIMEN (Node.js)。<b>SHT30</b> の温度が <b>28 度</b>を超えたら <b>GPIO 26</b> の LED を点滅させて</p>
+<p class="me good"><b>GitHub の chirimen-oh/chirimen-deepwiki を読んで</b>、Raspberry Pi Zero の CHIRIMEN (Node.js)。<b>SHT30</b> の温度が <b>28 度</b>を超えたら <b>GPIO 26</b> の LED を点滅させて</p>
 <p class="ai">コードはこちらです。(まず動かして確かめよう)</p>
 </div>
 <div>
 
-**部品の型番・ピン番号・数字**を書く
+**型番・ピン番号・数字**を書く
 
-CHIRIMEN に詳しい AI (登録不要)
-https://deepwiki.com/chirimen-oh/chirimen-deepwiki
+[DeepWiki](https://deepwiki.com/chirimen-oh/chirimen-deepwiki) に聞く
+
 
 - エラーは全文を貼る
 - 配線は自分の目で確かめる
@@ -724,6 +724,17 @@ https://deepwiki.com/chirimen-oh/chirimen-deepwiki
 </div>
 
 <!-- _footer: https://chirimen.org/pizero/using-ai-assistant -->
+
+---
+
+## AI プロバイダー一覧
+
+1. [DeepWiki](https://deepwiki.com/chirimen-oh/chirimen-deepwiki)
+2. [Gemini](https://www.google.com/search?udm=50&q=GitHub%20%E3%81%AE%20chirimen-oh%2Fchirimen-deepwiki%20%E3%82%92%E8%AA%AD%E3%82%93%E3%81%A7%E3%80%81Raspberry%20Pi%20Zero%20%E3%81%AE%20CHIRIMEN%20%28Node.js%29%20%E3%81%A7%E3%80%81SHT30%20%E3%81%AE%E6%B8%A9%E5%BA%A6%E3%81%8C%2028%20%E5%BA%A6%E3%82%92%E8%B6%85%E3%81%88%E3%81%9F%E3%82%89%20GPIO%2026%20%E3%81%AE%20LED%20%E3%82%92%E7%82%B9%E6%BB%85%E3%81%95%E3%81%9B%E3%82%8B%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%9B%B8%E3%81%84%E3%81%A6)
+3. [ChatGPT](https://chatgpt.com/?hints=search&q=GitHub%20%E3%81%AE%20chirimen-oh%2Fchirimen-deepwiki%20%E3%82%92%E8%AA%AD%E3%82%93%E3%81%A7%E3%80%81Raspberry%20Pi%20Zero%20%E3%81%AE%20CHIRIMEN%20%28Node.js%29%20%E3%81%A7%E3%80%81SHT30%20%E3%81%AE%E6%B8%A9%E5%BA%A6%E3%81%8C%2028%20%E5%BA%A6%E3%82%92%E8%B6%85%E3%81%88%E3%81%9F%E3%82%89%20GPIO%2026%20%E3%81%AE%20LED%20%E3%82%92%E7%82%B9%E6%BB%85%E3%81%95%E3%81%9B%E3%82%8B%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%9B%B8%E3%81%84%E3%81%A6)
+4. [Brave](https://search.brave.com/ask?q=GitHub%20%E3%81%AE%20chirimen-oh%2Fchirimen-deepwiki%20%E3%82%92%E8%AA%AD%E3%82%93%E3%81%A7%E3%80%81Raspberry%20Pi%20Zero%20%E3%81%AE%20CHIRIMEN%20%28Node.js%29%20%E3%81%A7%E3%80%81SHT30%20%E3%81%AE%E6%B8%A9%E5%BA%A6%E3%81%8C%2028%20%E5%BA%A6%E3%82%92%E8%B6%85%E3%81%88%E3%81%9F%E3%82%89%20GPIO%2026%20%E3%81%AE%20LED%20%E3%82%92%E7%82%B9%E6%BB%85%E3%81%95%E3%81%9B%E3%82%8B%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%9B%B8%E3%81%84%E3%81%A6)
+
+<small class="note">※ [Claude](https://claude.ai/new?q=GitHub%20%E3%81%AE%20chirimen-oh%2Fchirimen-deepwiki%20%E3%82%92%E8%AA%AD%E3%82%93%E3%81%A7%E3%80%81Raspberry%20Pi%20Zero%20%E3%81%AE%20CHIRIMEN%20%28Node.js%29%20%E3%81%A7%E3%80%81SHT30%20%E3%81%AE%E6%B8%A9%E5%BA%A6%E3%81%8C%2028%20%E5%BA%A6%E3%82%92%E8%B6%85%E3%81%88%E3%81%9F%E3%82%89%20GPIO%2026%20%E3%81%AE%20LED%20%E3%82%92%E7%82%B9%E6%BB%85%E3%81%95%E3%81%9B%E3%82%8B%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%9B%B8%E3%81%84%E3%81%A6) はログインすれば使える</small>
 
 ---
 
@@ -1112,6 +1123,7 @@ section.chapter h1 { font-size: 3rem; margin: 0.3rem auto; }
 .bubble small { display: block; font-size: 0.75rem; font-weight: 400; }
 .wish { margin: 0.3rem 0; }
 .tm { display: block; font-size: 0.5rem; opacity: 0.8; }
+.note { display: block; font-size: 0.65rem; }
 
 .chat p { font-size: 0.75rem; margin: 0.35rem 0; padding: 0.45rem 0.8rem; border-radius: 0.6rem; width: fit-content; max-width: 88%; line-height: 1.5; }
 .chat .me { background: var(--sky); margin-left: auto; }
