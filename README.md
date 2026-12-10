@@ -32,8 +32,8 @@ WebDINO Japan エンジニア [渡邉浩平](https://scrapbox.io/intro-to-web-de
 一般社団法人 WebDINO Japan エンジニア
 
 1992 年生まれ。岡山県<ruby>総社市<rt>そうじゃし</rt></ruby>出身。鳥取大学工学部卒。
-2019 年から WebDINO Japan で、Web の仕事をしています。
-OSSを組み合わせてコンピューターで遊ぶのが好きです。
+2019 年から WebDINO Japan で Web の仕事をしています。
+コンピューターで OSS を使って遊ぶのが楽しいです。
 
 ---
 
