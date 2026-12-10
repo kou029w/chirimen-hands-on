@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap");
 
 /* 白黒印刷でも読めるよう、色ではなく線と文字で区別する */
 @page { size: A4; margin: 12mm; }
@@ -7,11 +7,11 @@
 * { box-sizing: border-box; }
 
 html {
-  font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Yu Gothic", sans-serif;
+  font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
   font-weight: 500;
   font-size: 11pt;
   line-height: 1.5;
-  color: #1f2a44;
+  color: #343e46;
 }
 
 body { margin: 0; }
@@ -46,15 +46,13 @@ code { font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-size: 0.92
   justify-content: space-between;
   gap: 6mm;
   padding-bottom: 2mm;
-  border-bottom: 1.2mm solid var(--step, #1f2a44);
+  border-bottom: 1.2mm solid var(--step, #343e46);
 }
 
 .head .fill { display: flex; gap: 6mm; font-size: 10pt; white-space: nowrap; }
-.head .fill span { display: inline-block; width: 38mm; border-bottom: 0.3mm solid #1f2a44; }
+.head .fill span { display: inline-block; width: 38mm; border-bottom: 0.3mm solid #343e46; }
 
-.s1 { --step: #e0b100; }
-.s2 { --step: #4a90d9; }
-.s3 { --step: #5aa85e; }
+.s1, .s2, .s3 { --step: #f5ce52; }
 
 .num {
   display: inline-grid;
@@ -63,14 +61,14 @@ code { font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-size: 0.92
   height: 8mm;
   margin-right: 2mm;
   border-radius: 50%;
-  background: var(--step, #1f2a44);
-  color: #fff;
+  background: var(--step, #343e46);
+  color: #343e46;
   font-weight: 700;
   vertical-align: middle;
 }
 
 .box {
-  border: 0.5mm solid #1f2a44;
+  border: 0.5mm solid #343e46;
   border-radius: 3mm;
   padding: 3mm 4mm;
 }
@@ -82,7 +80,7 @@ code { font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-size: 0.92
   background: repeating-linear-gradient(to bottom, transparent 0 8.6mm, #c9ced9 8.6mm 9mm);
 }
 
-.blank { display: inline-block; border-bottom: 0.4mm solid #1f2a44; }
+.blank { display: inline-block; border-bottom: 0.4mm solid #343e46; }
 
 .foot { display: flex; justify-content: space-between; align-items: center; font-size: 7.5pt; color: #55607a; }
 .foot img { height: 4mm; vertical-align: middle; margin-right: 1mm; }
