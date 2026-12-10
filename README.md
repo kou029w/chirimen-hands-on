@@ -63,13 +63,14 @@ OSSを組み合わせてコンピューターで遊ぶのが好きです。
 この 4 つを自分でつなげるようになる
 
 <div class="fig">
-<svg viewBox="0 0 1100 300" role="img" aria-label="入力、判断、出力、通信の関係図">
-<path class="wire" d="M190 110H320M510 110H640M415 180V235H870"/>
-<path class="flow" d="M190 110H320M510 110H640M415 180V235H870"/>
+<svg viewBox="-10 -10 1120 340" role="img" aria-label="入力から判断、判断から出力へ進み、判断と Web (データ)・AI (推論) が双方向にやりとりする関係図。入力・判断・出力を、3D プリンターで作ったケースなどが囲む">
+<rect x="-8" y="0" width="846" height="320" rx="20" class="bx"/><text x="20" y="298" class="l">3D プリンター (製造)<tspan dx="16" font-size="21" font-weight="500">試作・治具・ケース</tspan></text>
+<path class="wire" d="M190 110H320M510 110H640M405 180V240H870M870 220H425V180"/>
+<path class="flow" d="M190 110H320M510 110H640M405 180V240H870M870 220H425V180"/>
 <g class="hex"><path d="M100 20l87 50v80l-87 50l-87-50v-80z" class="hx sky"/><text x="100" y="105">入力</text><text x="100" y="140" class="s">センサー</text></g>
 <g class="hex"><path d="M415 20l87 50v80l-87 50l-87-50v-80z" class="hx sun"/><text x="415" y="105">判断</text><text x="415" y="140" class="s">JavaScript</text></g>
 <g class="hex"><path d="M730 20l87 50v80l-87 50l-87-50v-80z" class="hx coral"/><text x="730" y="105">出力</text><text x="730" y="140" class="s">LED・モーター</text></g>
-<g class="hex"><path d="M965 125l87 50v80l-87 50l-87-50v-80z" class="hx leaf" transform="translate(0 -10)"/><text x="965" y="205">通信</text><text x="965" y="240" class="s">スマホ・サーバー</text></g>
+<g class="hex"><path d="M965 125l87 50v80l-87 50l-87-50v-80z" class="hx leaf" transform="translate(0 -10)"/><text x="965" y="196" class="s b">Web (データ)</text><text x="965" y="230" class="s b">AI (推論)</text></g>
 </svg>
 </div>
 
@@ -205,7 +206,7 @@ GPIO の電圧を変えて LED を点滅させる
 <path class="wire" d="M230 70H900V190H230"/>
 <path class="flow on2" d="M230 70H900V190H230"/>
 <text x="290" y="50" class="s">GPIO 26</text><text x="280" y="225" class="s">GND</text>
-<rect x="430" y="48" width="130" height="44" rx="10" fill="#d9b382" stroke="#343e46" stroke-width="3"/><path d="M455 48v44M480 48v44M505 48v44" stroke-width="9" stroke="#6b3e1e"/><text x="495" y="125" class="s">抵抗 1 kΩ</text>
+<rect x="430" y="48" width="130" height="44" rx="10" fill="#f0dfb8" stroke="#343e46" stroke-width="3"/><g stroke-width="10"><path d="M452 49.5v41" stroke="#8b4513"/><path d="M476 49.5v41" stroke="#000"/><path d="M500 49.5v41" stroke="#d62828"/><path d="M538 49.5v41" stroke="#b8860b"/></g><text x="495" y="125" class="s">抵抗 1 kΩ</text>
 <circle cx="900" cy="130" r="70" class="glow"/><circle cx="900" cy="130" r="32" class="bulb"/><text x="1010" y="137">LED</text><text x="965" y="85" class="s">＋ 長い足</text>
 <path d="M60 310H200V260H360V310H520V260H680V310H840V260H1000V310H1080" class="sq"/><circle r="9" cx="60" cy="0" class="sqdot"/><text x="60" y="262" class="s">3.3V</text><text x="32" y="316" class="s">0V</text>
 </svg>
@@ -648,10 +649,11 @@ while (true) {
 ---
 
 <!-- _backgroundImage: url("./assets/partslist-overview.webp") -->
-<!-- _backgroundSize: cover -->
-<!-- _backgroundPosition: top -->
+<!-- _backgroundSize: contain -->
+<!-- _backgroundPosition: right -->
+<!-- _backgroundColor: "#fafaf8" -->
 <!-- _header: "" -->
-<!-- _footer: 一覧を拡大して見る: https://chirimen.org/partslist -->
+<!-- _footer: 一覧を拡大して見る<br>https://chirimen.org/partslist -->
 
 ---
 
