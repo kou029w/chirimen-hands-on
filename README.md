@@ -51,7 +51,7 @@ WebDINO Japan エンジニア [渡邉浩平](https://scrapbox.io/intro-to-web-de
 
 <div class="road">
 <div class="stop now"><i></i><time>12/12 (土)</time><b>講習会 1 日目</b><small>米子 / 動かす</small></div>
-<div class="stop now"><i></i><time>12/13 (日)</time><b>講習会 2 日目</b><small>米子 / 考える</small></div>
+<div class="stop now"><i></i><time>12/13 (日)</time><b>講習会 2 日目</b><small>米子 / 選ぶ・考える</small></div>
 <div class="stop"><i></i><time>約 4 週間</time><b>準備</b><small>チームで材料を集める</small></div>
 <div class="stop"><i></i><time>1/9–10</time><b>ハッカソン</b><small>鳥取大学 鳥取キャンパス</small></div>
 </div>
@@ -113,7 +113,6 @@ https://chirimen.org/pizero/
 <li class="on"><b>① 光らせる</b> セットアップ・LED</li>
 <li class="on"><b>② 読む</b> スイッチ・センサー</li>
 <li class="on"><b>③ つなぐ</b> スマホから光らせる</li>
-<li class="on"><b>④ 選ぶ</b> 好きな部品を試す</li>
 <li><time>17:30</time>終了</li>
 </ul>
 
@@ -621,6 +620,59 @@ while (true) {
 
 ---
 
+<!-- _class: yellow -->
+
+## Day 1 のまとめ
+
+<div class="steps">
+<div class="step in"><span class="ico">🌡️</span><span class="ttl">読む</span><span class="sub">スイッチ・センサー</span></div>
+<span class="arr">▶</span>
+<div class="step mid"><span class="ico">❓</span><span class="ttl">もし〜なら</span><span class="sub">しきい値で判断する</span></div>
+<span class="arr">▶</span>
+<div class="step net"><span class="ico">📡</span><span class="ttl">つなぐ</span><span class="sub">スマホと通信する</span></div>
+<span class="arr">▶</span>
+<div class="step out"><span class="ico">💡</span><span class="ttl">動かす</span><span class="sub">LED</span></div>
+</div>
+
+明日は、これを使って **だれのために何を作るか** を考えます
+
+---
+
+<!-- header: "" -->
+<!-- _class: dark chapter -->
+
+# Day 2
+
+<ul class="tl">
+<li><time>10:00</time>Day 1 のまとめ</li>
+<li class="on"><b>④ 選ぶ</b> 好きな部品を試す・AI に書いてもらう</li>
+<li><time>11:20</time>片付け・チーム分け発表</li>
+<li class="on"><b>⑤ 考える</b> テーマと作品の条件</li>
+<li><time>13:00</time>アイデアワークショップ・チーム作戦タイム</li>
+<li><time>17:00</time>終了</li>
+</ul>
+
+---
+
+<!-- _header: "" -->
+<!-- _class: yellow -->
+
+## Day 1 のまとめ
+
+<div class="steps">
+<div class="step in"><span class="ico">🌡️</span><span class="ttl">読む</span><span class="sub">スイッチ・センサー</span></div>
+<span class="arr">▶</span>
+<div class="step mid"><span class="ico">❓</span><span class="ttl">もし〜なら</span><span class="sub">しきい値で判断する</span></div>
+<span class="arr">▶</span>
+<div class="step net"><span class="ico">📡</span><span class="ttl">つなぐ</span><span class="sub">スマホと通信する</span></div>
+<span class="arr">▶</span>
+<div class="step out"><span class="ico">💡</span><span class="ttl">動かす</span><span class="sub">LED</span></div>
+</div>
+
+今日は、これを使って **だれのために何を作るか** を考えます
+
+---
+
 <!-- header: "① 光らせる ▸ ② 読む ▸ ③ つなぐ ▸ **④ 選ぶ** ▸ ⑤ 考える" -->
 <!-- _class: dark chapter -->
 <!-- _header: "" -->
@@ -740,21 +792,31 @@ while (true) {
 
 ---
 
+<!-- header: "" -->
 <!-- _class: yellow -->
 
-## Day 1 のまとめ
+## 片付けの前に: 大事なこと
 
-<div class="steps">
-<div class="step in"><span class="ico">🌡️</span><span class="ttl">読む</span><span class="sub">スイッチ・センサー</span></div>
-<span class="arr">▶</span>
-<div class="step mid"><span class="ico">❓</span><span class="ttl">もし〜なら</span><span class="sub">しきい値で判断する</span></div>
-<span class="arr">▶</span>
-<div class="step net"><span class="ico">📡</span><span class="ttl">つなぐ</span><span class="sub">スマホと通信する</span></div>
-<span class="arr">▶</span>
-<div class="step out"><span class="ico">💡</span><span class="ttl">動かす</span><span class="sub">LED・モーター</span></div>
-</div>
+- テーマは **Web×IoT で鳥取の課題を解決！** (AI・ロボティクスも活用)
+- 作品の条件は 4 つ: **Web 標準技術・CHIRIMEN・モノを作る・無線でつながる**
+- 材料費は 1 チーム **25,000 円 (税込) まで**。**12/20 ごろまでに注文**、レシートか領収書を残す
+- 書いたコードは、機材を返す前にパソコンへ保存
 
-明日は、これを使って **だれのために何を作るか** を考えます
+このあと、チーム分けを発表します
+
+---
+
+## ⚠ 片付け
+
+借りた機材を返却しましょう
+
+![bg right:48%](./assets/pizero.webp)
+
+- Raspberry Pi・USB ケーブル
+- SD カード (抜き忘れに注意)
+- 応用センサーキットの中身
+
+**返す前に** 自分で書いたコードをコピーして、パソコンに保存する
 
 ---
 
@@ -762,25 +824,11 @@ while (true) {
 <!-- _class: dark chapter -->
 <!-- _header: "" -->
 
-# Day 2
-
-<ul class="tl">
-<li><time>10:00</time>チーム分け発表</li>
-<li class="on"><b>⑤ 考える</b> アイデアワークショップ</li>
-<li class="on">チーム作戦タイム</li>
-<li><time>17:00</time>終了</li>
-</ul>
-
----
-
-<!-- _class: dark chapter -->
-<!-- _header: "" -->
-
 <div class="mark">5</div>
 
 # 考える
 
-チームで、ハッカソンで作るものを決める
+テーマと条件を確かめて、午後のワークショップで作るものを決める
 
 ---
 
@@ -835,68 +883,6 @@ AI・ロボティクスも活用してみよう！
 
 ---
 
-## 困っている人から考える
-
-<p class="bubble">「通学や実験、家の手伝いで、最近ちょっと困ったことは？」<small>自分が毎日見ている鳥取でいい。大きな社会課題でなくても OK</small></p>
-
-1. ペアで 5 分ずつ聞き合う
-2. 解決策は言わず「**いつ？ どこで？ だれが？**」と聞く
-3. **「◯◯さんは、＿＿＿したい」** の 1 文にする
-
-<!-- NOTE: 人数が奇数のときは 3 人組にして、A→B、B→C、C→A の順で聞く。 -->
-
----
-
-## 困りごとを「しくみ」にする
-
-<p class="wish">例: 雪の朝は、<b>早めに起きて雪かきしたい</b></p>
-<div class="steps small">
-<div class="step in"><span class="ttl">入力</span><span class="ico">🌡️</span><span class="sub">外の温湿度</span></div>
-<span class="arr">▶</span>
-<div class="step mid"><span class="ttl">判断</span><span class="ico">❓</span><span class="sub">朝 5 時に 0 ℃ 以下</span></div>
-<span class="arr">▶</span>
-<div class="step net"><span class="ttl">通信</span><span class="ico">📡</span><span class="sub">外から家の中へ</span></div>
-<span class="arr">▶</span>
-<div class="step out"><span class="ttl">出力</span><span class="ico">🦾</span><span class="sub">サーボがカーテンを開ける</span></div>
-</div>
-
-**本当に雪は分かる？** 温度だけでは足りないかも。使う前に疑うのも作戦会議の仕事
-
----
-
-## 得意を持ち寄る
-
-<div class="cards five">
-<div><b>⚙️ 動き・構造</b><span>機構、ケース、CAD</span></div>
-<div><b>⚡ 回路</b><span>電源、配線、はんだ付け</span></div>
-<div><b>💻 プログラム</b><span>Web 画面、通信、AI</span></div>
-<div><b>🧪 はかる</b><span>実験、しきい値決め、データ</span></div>
-<div><b>🎨 伝える</b><span>見た目、使い勝手、発表</span></div>
-</div>
-
-ひとりで全部できなくていい。学科や学校、仕事がちがうほど、作れるものが増えます
-
-まず自己紹介: **名前・普段やっていること・今回やってみたい担当**
-
----
-
-## できかけで見せて、直す
-
-<div class="loop">
-<div class="node" style="--i:0; grid-area:a"><b>作る</b><small>見本をつなげるだけ</small></div>
-<span class="arr" style="grid-area:ab">▶</span>
-<div class="node" style="--i:1; grid-area:b"><b>使ってもらう</b><small>説明せずに見る</small></div>
-<span class="arr" style="grid-area:bc">▼</span>
-<div class="node" style="--i:2; grid-area:c"><b>聞く</b><small>＋よかった −いまいち<br>？わからない ！ひらめいた</small></div>
-<span class="arr" style="grid-area:cd">◀</span>
-<div class="node" style="--i:3; grid-area:d"><b>直す</b><small>1 か所ずつ</small></div>
-<span class="arr" style="grid-area:da">▲</span>
-</div>
-
-**「1 つ動いたら完成」の形**を先に決めると、当日あわてません
-
----
-
 <!-- _class: dark -->
 
 ## ハッカソンまでにやること
@@ -910,20 +896,6 @@ AI・ロボティクスも活用してみよう！
 
 材料費は 1 チーム **25,000 円 (税込) まで**。レシートか領収書を必ず残す
 [材料を買うときのヒント](https://gist.github.com/elie-j/8a27e7a65a40371e0cda5754ce0a063d)
-
----
-
-## ⚠ 片付け
-
-借りた機材を返却しましょう
-
-![bg right:48%](./assets/pizero.webp)
-
-- Raspberry Pi・USB ケーブル
-- SD カード (抜き忘れに注意)
-- 応用センサーキットの中身
-
-**返す前に** 自分で書いたコードをコピーして、パソコンに保存する
 
 ---
 
